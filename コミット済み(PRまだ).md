@@ -9,9 +9,6 @@
 - feature/front/strorybook
 7/25 記事を登録するのボタンをコンポーネント化
 
-1.
-- feature/linter
-7/27テストのためのjest.setup.tsをimportに変更
 
 2.
 - feature/context-user-fix
