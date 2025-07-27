@@ -1,30 +1,39 @@
+今の疑問に対する答え
+🔹「mobile/components がある。このままでいい？」
+答え：長期的には shared/components に移動を検討した方がよいです。
+
+理由：
+
+components が「どの機能にも属さない共通 UI」なのであれば、それは shared 配下に置く方が役割が明確。
+
+mobile/components という名前だと「モバイル専用の共通コンポーネント」のような意味になり曖昧で
+
 ```
 /src
-  /shared             ← アプリ全体で共通して使う部品・ロジック
-    /components       ← 汎用UIコンポーネント（Button, TextFieldなど）
-    /hooks            ← 汎用カスタムフック
-    /utils            ← ユーティリティ関数
-    /constants        ← 定数
-    /types            ← 型定義（TypeScript）
+  /shared
+    /components       ← 汎用的な UI（Button, TextInput など）
+    /hooks
+    /utils
+    /types
+    /constants
 
-  /features           ← 機能単位でまとめた構成（ドメイン中心）
+  /features
     /auth
-      /components     ← 認証専用UIコンポーネント（LoginFormなど）
+      /components     ← ログイン画面専用UI
       /hooks
-      /screens        ← ログイン画面など
-      /services       ← 認証API呼び出し
+      /services       ← API通信など
+      /slice.ts       ← 状態管理(RTKなど)
     /profile
-      /components
-      /screens
-      /services
-    ...
+      ...
 
-  /navigation         ← React Navigation の設定
-  /store              ← Redux や Zustand などの状態管理
+  /pages
+    /LoginPage
+      index.tsx       ← ページのエントリーポイント
+    /ProfilePage
+      index.tsx
+
+  /navigation
+  /store
   /App.tsx
-
-
-
-
 
 ```
