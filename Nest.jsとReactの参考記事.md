@@ -1,0 +1,1 @@
+https://zenn.dev/red_frasco/articles/d5b7ec71ceacf6?utm_source=chatgpt.com
