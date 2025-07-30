@@ -1,10 +1,4 @@
 - feature/loginLayout
-7/28 ログインレイアウト
-実装中
-ログインレイアウト作成
-ルーティング設定
-
-- feature/loginLayout
 マージ後ログアウト実装
 
 - feature/jest
