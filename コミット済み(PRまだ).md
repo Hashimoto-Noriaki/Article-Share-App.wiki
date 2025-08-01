@@ -7,9 +7,6 @@
 - feature/front/strorybook
 7/25 記事を登録するのボタンをコンポーネント化
 
-
-2.
-- feature/context-user-fix
 7/27
 
 3.
