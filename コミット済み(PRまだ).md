@@ -17,5 +17,12 @@
 他の実装が終わるまで/ESLIntとPrettierの設定
 
 
+これから実装
+- テックブログ共有アプリをconstantsにする
+- libsで関数を切り出す
+- Utilを使う
+- Serviceを使う
+
+
 
 
