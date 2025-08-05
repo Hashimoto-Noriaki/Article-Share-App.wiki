@@ -1,3 +1,37 @@
+### ESLint 公式ドキュメント
+🌐 公式サイト:
+https://eslint.org
+
+📄 基本設定（Configuration）
+https://eslint.org/docs/latest/use/configure/
+
+📦 ESLint CLI の使い方
+https://eslint.org/docs/latest/use/command-line-interface
+
+💡 VSCode との統合（公式ではなく GitHub 推奨）
+https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
+
+✅ Prettier 公式ドキュメント
+🌐 公式サイト:
+https://prettier.io
+
+📄 設定オプション:
+https://prettier.io/docs/en/options.html
+
+🛠 エディタ統合（VSCodeなど）:
+https://prettier.io/docs/en/editors.html
+
+📁 設定ファイル（.prettierrc）について:
+https://prettier.io/docs/en/configuration.html
+
+✅ ESLint × Prettier の統合についての参考リソース
+📘 Prettier × ESLint を共存させる方法（公式）
+https://prettier.io/docs/en/integrating-with-linters.html
+
+📦 eslint-config-prettier GitHub（競合ルールの無効化）
+https://github.com/prettier/eslint-config-prettier
+
+
 ### ESLInt
 ```
 "env": {
