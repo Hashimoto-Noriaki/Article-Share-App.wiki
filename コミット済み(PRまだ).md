@@ -1,14 +1,11 @@
+
+
 - feature/loginLayout
 マージ後ログアウト実装
 
 - feature/front/strorybook
 7/25 記事を登録するのボタンをコンポーネント化
 
-7/27
-
-3.
-- feature/linter
-他の実装が終わるまで/ESLIntとPrettierの設定
 
 これから実装
 - テックブログ共有アプリをconstantsにする
