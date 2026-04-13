@@ -62,5 +62,3 @@ PR作成
                   
   4. 補助機能                                                                                                                          
   - .github/workflows/claude.yml — PRやIssueで @claude メンションすると対話的にClaude Codeを呼び出せる
-  - Slack通知 (review-notify.yml, review-reminder.yml) — レビュー依頼の即時通知＋毎朝9:55のリマインダー 
-
